@@ -1,0 +1,22 @@
+{
+    "company_code": "IKCO",
+    "tse_symbol": "خودرو",
+    "source_file": "IKCO.parquet",
+    "processing_date_utc": "2026-11-27T17:56:42.426009+00:00",
+    "research_start_date": "2000-01-01",
+    "research_end_date": "2023-12-31",
+    "original_observations": 5330,
+    "period_observations": 4772,
+    "excluded_observations": 558,
+    "duplicate_dates": 0,
+    "actual_start_date": "2001-03-25",
+    "actual_end_date": "2023-12-31",
+    "preprocessing": [
+        "date parsing",
+        "chronological sorting",
+        "research-period filtering"
+    ],
+    "imputation_applied": false,
+    "duplicates_removed": false,
+    "scaling_applied": false
+}

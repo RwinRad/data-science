@@ -1,0 +1,22 @@
+{
+    "company_code": "FMLI",
+    "tse_symbol": "فملی",
+    "source_file": "FMLI.parquet",
+    "processing_date_utc": "2026-11-27T17:56:42.501560+00:00",
+    "research_start_date": "2000-01-01",
+    "research_end_date": "2023-12-31",
+    "original_observations": 4338,
+    "period_observations": 3750,
+    "excluded_observations": 588,
+    "duplicate_dates": 0,
+    "actual_start_date": "2007-02-04",
+    "actual_end_date": "2023-12-31",
+    "preprocessing": [
+        "date parsing",
+        "chronological sorting",
+        "research-period filtering"
+    ],
+    "imputation_applied": false,
+    "duplicates_removed": false,
+    "scaling_applied": false
+}

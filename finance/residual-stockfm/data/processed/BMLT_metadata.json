@@ -1,0 +1,22 @@
+{
+    "company_code": "BMLT",
+    "tse_symbol": "وبملت",
+    "source_file": "BMLT.parquet",
+    "processing_date_utc": "2026-11-27T17:56:42.535453+00:00",
+    "research_start_date": "2000-01-01",
+    "research_end_date": "2023-12-31",
+    "original_observations": 3733,
+    "period_observations": 3124,
+    "excluded_observations": 609,
+    "duplicate_dates": 0,
+    "actual_start_date": "2009-02-18",
+    "actual_end_date": "2023-12-26",
+    "preprocessing": [
+        "date parsing",
+        "chronological sorting",
+        "research-period filtering"
+    ],
+    "imputation_applied": false,
+    "duplicates_removed": false,
+    "scaling_applied": false
+}

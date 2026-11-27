@@ -1,0 +1,22 @@
+{
+    "company_code": "SBND",
+    "tse_symbol": "شبندر",
+    "source_file": "SBND.parquet",
+    "processing_date_utc": "2026-11-27T17:56:42.566762+00:00",
+    "research_start_date": "2000-01-01",
+    "research_end_date": "2023-12-31",
+    "original_observations": 2825,
+    "period_observations": 2258,
+    "excluded_observations": 567,
+    "duplicate_dates": 0,
+    "actual_start_date": "2012-06-24",
+    "actual_end_date": "2023-12-31",
+    "preprocessing": [
+        "date parsing",
+        "chronological sorting",
+        "research-period filtering"
+    ],
+    "imputation_applied": false,
+    "duplicates_removed": false,
+    "scaling_applied": false
+}

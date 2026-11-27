@@ -1,0 +1,22 @@
+{
+    "company_code": "KCHD",
+    "tse_symbol": "کچاد",
+    "source_file": "KCHD.parquet",
+    "processing_date_utc": "2026-11-27T17:56:42.519371+00:00",
+    "research_start_date": "2000-01-01",
+    "research_end_date": "2023-12-31",
+    "original_observations": 4923,
+    "period_observations": 4336,
+    "excluded_observations": 587,
+    "duplicate_dates": 0,
+    "actual_start_date": "2003-10-19",
+    "actual_end_date": "2023-12-31",
+    "preprocessing": [
+        "date parsing",
+        "chronological sorting",
+        "research-period filtering"
+    ],
+    "imputation_applied": false,
+    "duplicates_removed": false,
+    "scaling_applied": false
+}
