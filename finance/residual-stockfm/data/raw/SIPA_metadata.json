@@ -1,0 +1,22 @@
+{
+    "company_code": "SIPA",
+    "tse_symbol": "خساپا",
+    "insCode": "44891482026867833",
+    "data_source": "pytse-client",
+    "package_version": "1.0.0b1",
+    "adjusted": false,
+    "retrieved_at_utc": "2026-11-27T17:51:35.129115+00:00",
+    "observations": 5347,
+    "columns": [
+        "date",
+        "open",
+        "high",
+        "low",
+        "adjClose",
+        "value",
+        "volume",
+        "count",
+        "yesterday",
+        "close"
+    ]
+}

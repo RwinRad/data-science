@@ -1,0 +1,22 @@
+{
+    "company_code": "BTEJ",
+    "tse_symbol": "وتجارت",
+    "insCode": "63917421733088077",
+    "data_source": "pytse-client",
+    "package_version": "1.0.0b1",
+    "adjusted": false,
+    "retrieved_at_utc": "2026-11-27T17:51:41.648746+00:00",
+    "observations": 3644,
+    "columns": [
+        "date",
+        "open",
+        "high",
+        "low",
+        "adjClose",
+        "value",
+        "volume",
+        "count",
+        "yesterday",
+        "close"
+    ]
+}

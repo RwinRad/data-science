@@ -1,0 +1,22 @@
+{
+    "company_code": "BMLT",
+    "tse_symbol": "وبملت",
+    "insCode": "778253364357513",
+    "data_source": "pytse-client",
+    "package_version": "1.0.0b1",
+    "adjusted": false,
+    "retrieved_at_utc": "2026-11-27T17:51:39.705724+00:00",
+    "observations": 3733,
+    "columns": [
+        "date",
+        "open",
+        "high",
+        "low",
+        "adjClose",
+        "value",
+        "volume",
+        "count",
+        "yesterday",
+        "close"
+    ]
+}
