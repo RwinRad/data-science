@@ -1,0 +1,23 @@
+{
+    "company_code": "FOLD",
+    "tse_symbol": "فولاد",
+    "data_source": "Tehran Stock Exchange",
+    "library": "pytse-client",
+    "library_version": "1.0.0b1",
+    "adjust": false,
+    "include_jdate": false,
+    "retrieved_at_utc": "2026-11-27T17:01:09.566431+00:00",
+    "number_of_observations": 4276,
+    "columns": [
+        "date",
+        "open",
+        "high",
+        "low",
+        "adjClose",
+        "value",
+        "volume",
+        "count",
+        "yesterday",
+        "close"
+    ]
+}
